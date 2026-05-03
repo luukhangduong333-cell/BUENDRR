@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <div class="social-container">
+    <h3>Kết nối với chúng tôi</h3>
+    <div class="link-group">
+        <!-- Thay link Facebook của bạn vào dấu # -->
+        <a href="https://www.facebook.com" target="_blank" class="social-btn facebook">
+            Facebook
+        </a>
+
+        <!-- Thay link YouTube của bạn vào dấu # -->
+        <a href="https://www.youtube.com" target="_blank" class="social-btn youtube">
+            YouTube
+        </a>
+    </div>
+</div>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đề Thi Thử AZOTA 2026 | BUENDER</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-green: #27ae60;
+            --dark-green: #1e8449;
+            --light-green: #eafaf1;
+            --bg-color: #2ecc71; /* Màu nền xanh lá */
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--bg-color);
+            background: linear-gradient(135deg, #2ecc71 0%, #27ae60 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .main-container {
+            width: 100%;
+            max-width: 900px;
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+
+        /* Ô VUÔNG GIỚI THIỆU */
+        .intro-box {
+            border: 4px solid var(--primary-green);
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 40px;
+            background-color: var(--light-green);
+            position: relative;
+        }
+
+        .intro-box h1 {
+            color: var(--dark-green);
+            margin: 0;
+            font-size: 28px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .intro-box p {
+            margin: 10px 0 0;
+            color: #555;
+            font-weight: 600;
+        }
+
+        /* HỆ THỐNG 3 Ô LỰA CHỌN */
+        .selection-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .option-card {
+            background: #ffffff;
+            border: 1px solid #ddd;
+            padding: 25px;
+            border-radius: 15px;
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .option-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--primary-green);
+            box-shadow: 0 10px 20px rgba(39, 174, 96, 0.2);
+        }
+
+        .option-card label {
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 15px;
+            display: block;
+            font-size: 18px;
+        }
+
+        select {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #eee;
+            border-radius: 8px;
+            background-color: #fafafa;
+            font-family: 'Poppins', sans-serif;
+            cursor: pointer;
+            outline: none;
+            margin-bottom: 20px;
+        }
+
+        select:focus {
+            border-color: var(--primary-green);
+        }
+
+        .btn-open {
+            background-color: var(--primary-green);
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.3s;
+            text-transform: uppercase;
+            width: 100%;
+        }
+
+        .btn-open:hover {
+            background-color: var(--dark-green);
+        }
+
+        /* Responsive cho điện thoại */
+        @media (max-width: 600px) {
+            .main-container { padding: 20px; }
+            .intro-box h1 { font-size: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="main-container">
+    <div class="intro-box">
+        <h1>ĐỀ THI THỬ AZOTA THPT QG 2026</h1>
+        <p>Hệ thống ôn luyện | BUENDER</p>
+    </div>
+    
+    <div class="selection-grid">
+        <div class="option-card">
+            <label>Môn Vật Lý</label>
+            <select id="monVatLy">
+                <option value="">-- Chọn đề Vật Lý --</option>
+                <option value="https://azota.vn/de-thi/uyctmh">Đề số 1</option>
+                <option value="">Đề số 2</option>
+            </select>
+            <button class="btn-open" onclick="goLink('monVatLy')">Vào Thi Ngay</button>
+        </div>
+
+        <div class="option-card">
+            <label>Môn Hóa Học</label>
+            <select id="monHoaHoc">
+                <option value="">-- Chọn đề Hóa Học --</option>
+                <option value="https://azota.vn/de-thi/7ywtbs">Đề số 1</option>
+                <option value="https://azota.vn/link-hoa-2">Đề số 2</option>
+            </select>
+            <button class="btn-open" onclick="goLink('monHoaHoc')">Vào Thi Ngay</button>
+        </div>
+
+        <div class="option-card">
+            <label>Môn Toán </label>
+            <select id="monSinhHoc">
+                <option value="">-- Chọn đề Toán --</option>
+                <option value="https://azota.vn/link-sinh-1">Đề số 1</option>
+                <option value="https://azota.vn/link-sinh-2">Đề số 2</option>
+            </select>
+            <button class="btn-open" onclick="goLink('monSinhHoc')">Vào Thi Ngay</button>
+        </div>
+    </div>
+</div>
+
+<script>
+    function goLink(id) {
+        var link = document.getElementById(id).value;
+        if (link) {
+            window.open(link, '_blank');
+        } else {
+            alert("Vui lòng chọn một đề thi trước khi bấm nút!");
+        }
+    }
+  
+</script>
+
+
+</body>
+</html>
